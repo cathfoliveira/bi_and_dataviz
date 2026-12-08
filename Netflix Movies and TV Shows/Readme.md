@@ -1,7 +1,7 @@
 
 # Netflix Movies & TV Shows
 
-📊 The objective is to provide pbix examples so people can use public datasets and learn how to use different features of this powereful tool.
+🎬 The objective is to provide pbix examples so people can use public datasets and learn how to use different features of this powereful tool.
 
 - Data Modeling / ETL
 - Accumulated Chart
